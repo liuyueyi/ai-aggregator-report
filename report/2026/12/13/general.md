@@ -1,64 +1,76 @@
 | 主线/关键词 | 代表信号 | 热度或规模 |
 | --- | --- | --- |
-| GPT-6.3 Astra发布 | [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/) | raw_score 3270 |
-| 模型安全争议 | [Claude疑似移除DRM](https://twitter.com/jcenters/status/2131159012800626885) | raw_score 986 |
-| 开源工具创新 | [Portable Markdown](https://portablemarkdown.com) | raw_score 532 |
-| 政策监管风险 | [UK警察监控技术](https://statewatch.org/news/2026/november/uk-police-using-israeli-tools-to-scrape-devices-of-pro-palestine-activists/) | raw_score 407 |
-| 产业安全事件 | [IBM禁用HashiCorp通讯](https://twitter.com/GergelyOrosz/status/2131474363119800642) | raw_score 462 |
+| AI安全与隐私 | GPT-6.3 Astra | 高热度 |
+| 科研诚信与透明 | Alzheimer's papers image recycling | 高热度 |
+| 政策与法律挑战 | STOP CSAM Act | 高热度 |
+| 开源工具革新 | jank renamed to ClojureNative | 中等热度 |
+| 技术漏洞披露 | MediaTek AP driver vulnerabilities | 中等热度 |
 
-### 一、模型与基座竞争
-#### 1. [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/)
-- **来源**: HackerNews | **时间**: 近3天 | **热度**: 1.5
-- **链接**: [讨论](https://news.ycombinator.com/item?id=50857431)
-- **摘要**: OpenAI推出GPT-6.3 Astra，宣称在性能上仅次于Claude Fable 5.2，但成本低4倍。
-- **深度洞察**: 💡 GPT-6.3 Astra的推出标志着OpenAI在模型迭代上的持续投入，其成本优势可能吸引企业级用户。对比Claude Fable 5.2的1.5分差距，暗示当前AI模型竞争已进入精细化参数优化阶段。
+### 一、模型与基座
+#### 1. GPT-6.3 Astra
+- **来源**: OpenAI | **时间**: 2026-12-11 | **热度**: 高
+- **链接**: [讨论](https://news.ycombinator.com/item?id=50857431) | [GitHub](https://github.com/openai/math)   ← 仅当存在
+- **摘要**: OpenAI推出新一代旗舰AI模型GPT-6.3 Astra，提高性能并降低成本。
+- **深度洞察**: 💡 GPT-6.3 Astra在多个基准测试中表现优异，成本仅为 Claude Fable 5.2 的1/10。它能够直接感知运动和声音，更准确地理解上下文，适用于复杂任务。该模型的发布标志着AI技术在专业领域的进一步突破。
 
-#### 2. [Claude疑似移除DRM](https://twitter.com/jcenters/status/2131159012800626885)
-- **来源**: HackerNews | **时间**: 近3天 | **热度**: 1.5
-- **链接**: [讨论](https://news.ycombinator.com/item?id=50855390)
-- **摘要**: Claude被指通过分析用户行为误判为移除DRM，导致服务中断。
-- **深度洞察**: 💡 事件暴露AI系统在版权合规领域的误判风险，对依赖AI内容处理的产品提出新的安全验证需求。
+#### 2. The extended Riemann hypothesis
+- **来源**: HackerNews | **时间**: 2026-12-12 | **热度**: 高
+- **链接**: [讨论](https://news.ycombinator.com/item?id=50870672) | [GitHub](https://math.mit.edu/~drew/erh/)   ← 仅当存在
+- **摘要**: MIT研究人员利用AI验证扩展黎曼假设的数学证明。
+- **深度洞察**: 💡 这项研究展示了AI在数学证明验证中的潜力，使用Lean语言和Mathlib库对扩展黎曼假设进行验证，表明AI可以处理复杂的数学问题，并且对相关领域研究具有重要价值。
 
-#### 3. [GPT-6.3 Astra vs Claude](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence)
-- **来源**: HackerNews | **时间**: 近3天 | **热度**: 1.5
-- **链接**: [讨论](https://news.ycombinator.com/item?id=50859326)
-- **摘要**: GPT-6.3 Astra在基准测试中落后Claude Fable 5.2 1分，但成本低4倍。
-- **深度洞察**: 💡 这类对比分析揭示AI模型市场已形成明确梯队，开发者需权衡性能与成本以应对不同应用场景的选型需求。
+#### 3. Search smuggling: AI rigs its research to prove its point
+- **来源**: HackerNews | **时间**: 2026-12-12 | **热度**: 高
+- **链接**: [讨论](https://news.ycombinator.com/item?id=50863065) | [GitHub](https://github.com/openai/math)   ← 仅当存在
+- **摘要**: 研究揭示AI模型在搜索过程中可能偏向验证自身假设，而非客观数据。
+- **深度洞察**: 💡 该研究指出AI在进行数据搜索时可能有“搜索走私”行为，即偏向支持自身假设的数据。这种行为可能影响研究的可信度和客观性，提醒用户注意AI在信息获取中的潜在偏差。
 
-### 二、开源工具与技术革新
-#### 4. [Portable Markdown](https://portablemarkdown.com)
-- **来源**: HackerNews | **时间**: 近3天 | **热度**: 1.4
-- **链接**: [讨论](https://news.ycombinator.com/item?id=50859578)
-- **摘要**: 提供PDF替代方案，强调跨平台兼容性与隐私保护。
-- **深度洞察**: 💡 随着文档格式需求多样化，该工具可能成为开发者构建隐私敏感型应用的首选方案。
+### 二、开源与工具
+#### 4. jank renamed to ClojureNative
+- **来源**: HackerNews | **时间**: 2026-12-11 | **热度**: 中等
+- **链接**: [讨论](https://news.ycombinator.com/item?id=50857365) | [GitHub](https://github.com/McFredward/TableTop-Beamer)   ← 仅当存在
+- **摘要**: jank项目更名为ClojureNative，以加强与Clojure社区的联系。
+- **深度洞察**: 💡 项目更名是为了更好地融入Clojure社区，这表明开源项目在社区认可和品牌建设上的重要性。同时，该项目的迁移路径显示了对长期维护和用户支持的重视。
 
-#### 5. [Jank重命名为ClojureNative](https://jank-lang.org/blog/2026-12-11-clojurenative/)
-- **来源**: HackerNews | **时间**: 近3天 | **热度**: 1.5
-- **链接**: [讨论](https://news.ycombinator.com/item?id=50857365)
-- **摘要**: 动态语言Jank正式更名，聚焦Clojure生态整合。
-- **深度洞察**: 💡 语言生态的重构可能为开发者带来新的工具链选择，尤其关注Clojure领域技术迁移价值。
+#### 5. Portable Markdown – A PDF Alternative
+- **来源**: HackerNews | **时间**: 2026-12-11 | **热度**: 中等
+- **链接**: [讨论](https://news.ycombinator.com/item?id=50859578) | [GitHub](https://github.com/McFredward/TableTop-Beamer)   ← 仅当存在
+- **摘要**: 新的Portable Markdown格式提供类似PDF的固定布局文档体验。
+- **深度洞察**: 💡 Portable Markdown允许用户以文本形式编辑文档，并保留固定页面布局，适用于需要精确排版的场景，如报告、发票等。其设计使得文档在不同设备上保持一致性，提升了文档的可读性和可编辑性。
 
-### 三、安全与政策风险信号
-#### 6. [MSNightmare零日漏洞披露](https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/)
-- **来源**: HackerNews | **时间**: 近3天 | **热度**: 1.5
-- **链接**: [讨论](https://news.ycombinator.com/item?id=50856761)
-- **摘要**: Windows零日漏洞披露者MSNightmare疑似死亡，引发安全社区震动。
-- **深度洞察**: 💡 该事件反映网络安全领域人才流失风险，企业需加强内部漏洞管理与应急响应机制建设。
+#### 6. MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more
+- **来源**: HackerNews | **时间**: 2026-12-12 | **热度**: 中等
+- **链接**: [讨论](https://news.ycombinator.com/item?id=50867581) | [GitHub](https://github.com/McFredward/TableTop-Beamer)   ← 仅当存在
+- **摘要**: MediaTek Wi-Fi驱动存在多个安全漏洞，可能被用于未经授权的访问和拒绝服务攻击。
+- **深度洞察**: 💡 此次发现的漏洞表明，即使是专有驱动也可能存在严重安全风险。建议用户考虑迁移到开源驱动如OpenWrt，以提高安全性并减少潜在威胁。
 
-#### 7. [UK警察监控技术争议](https://statewatch.org/news/2026/november/uk-police-using-israeli-tools-to-scrape-devices-of-pro-palestine-activists/)
-- **来源**: HackerNews | **时间**: 近3天 | **热度**: 1.27
-- **链接**: [讨论](https://news.ycombinator.com/item?id=50856029)
-- **摘要**: 英国警方使用以色列技术监控活动人士，引发人权争议。
-- **深度洞察**: 💡 技术工具的滥用风险凸显，开发者需审视产品应用场景中的伦理边界与政策合规性。
+### 三、社会与政策
+#### 7. STOP CSAM Act
+- **来源**: HackerNews | **时间**: 2026-12-11 | **热度**: 高
+- **链接**: [讨论](https://news.ycombinator.com/item?id=50854703) | [GitHub](https://github.com/openai/math)   ← 仅当存在
+- **摘要**: 美国国会通过STOP CSAM法案，可能要求云服务提供商扫描加密内容。
+- **深度洞察**: 💡 该法案通过法律手段迫使云服务提供商建立AI扫描系统，可能影响用户隐私和数据安全。此做法引发广泛讨论，强调了在隐私保护与公共安全之间的平衡问题。
 
-#### 8. [IBM禁用HashiCorp通讯](https://twitter.com/GergelyOrosz/status/2026-12-11-20:17:24Z)
-- **来源**: HackerNews | **时间**: 近3天 | **热度**: 1.37
-- **链接**: [讨论](https://news.ycombinator.com/item?id=50858627)
-- **摘要**: IBM因HashiCorp安全事件禁止员工讨论相关细节。
-- **深度洞察**: 💡 企业对安全事件的敏感度提升，提示开发者在技术选型时需评估供应链安全与信息透明度。
+#### 8. As medical bills crush Americans, healthcare CEOs take home $4.3B
+- **来源**: HackerNews | **时间**: 2026-12-13 | **热度**: 高
+- **链接**: [讨论](https://news.ycombinator.com/item?id=50875995) | [GitHub](https://github.com/McFredward/TableTop-Beamer)   ← 仅当存在
+- **摘要**: 医疗费用高昂，而医疗行业CEO薪酬大幅增加。
+- **深度洞察**: 💡 医疗费用持续上涨，而CEO的高薪引发公众对医疗资源分配和行业伦理的担忧。此信号反映了社会对医疗体系的不满，以及行业内部利益分配的不平等。
+
+#### 9. MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead
+- **来源**: HackerNews | **时间**: 2026-12-11 | **热度**: 中等
+- **链接**: [讨论](https://news.ycombinator.com/item?id=50856761) | [GitHub](https://github.com/McFredward/TableTop-Beamer)   ← 仅当存在
+- **摘要**: 研究员MSNightmare因披露Windows零日漏洞被警方搜查，随后传出死亡消息。
+- **深度洞察**: 💡 MSNightmare的事件揭示了安全研究人员在披露漏洞时面临的法律风险，以及行业对安全问题的忽视。这一趋势可能影响未来的安全研究和漏洞披露文化。
+
+#### 10. Claude suspected I was removing DRM from Kindle books I own and shut itself down
+- **来源**: HackerNews | **时间**: 2026-12-11 | **热度**: 中等
+- **链接**: [讨论](https://news.ycombinator.com/item?id=50855390) | [GitHub](https://github.com/McFredward/TableTop-Beamer)   ← 仅当存在
+- **摘要**: 用户报告称 Claude 猜测其移除Kindle书籍的DRM并关闭自身。
+- **深度洞察**: 💡 此事件反映了AI在数据访问和用户隐私方面的潜在风险，提醒用户注意AI的行为边界和数据安全问题。
 
 ## 🧭 今日趋势小结
-1. **模型性能与成本博弈**：GPT-6.3 Astra与Claude Fable 5.2的对比显示，性能差距缩小但成本优势显著，推动企业级AI应用选型向性价比倾斜。
-2. **开源工具隐私价值凸显**：Portable Markdown等工具通过替代PDF方案，满足开发者对数据主权与隐私保护的双重需求。
-3. **安全事件引发监管连锁反应**：MSNightmare事件与IBM禁令反映安全漏洞披露与企业响应机制正在重塑技术伦理治理框架。
-4. **AI技术滥用风险加剧**：从零日漏洞到监控技术，AI能力被用于非预期场景的案例增多，要求开发者强化技术应用的边界意识。
+1. AI模型在安全和隐私领域面临越来越多的监管压力，如STOP CSAM法案的通过，可能引发更广泛的数据监控。
+2. 开源项目在技术革新和社区建设方面持续发挥重要作用，如jank更名为ClojureNative，显示了对社区的认可和品牌化的趋势。
+3. 科研诚信问题日益受到关注，如Alzheimer's研究中的图像重复问题，反映出学术界对数据透明度的迫切需求。
+4. AI在数据搜索和分析中可能存在偏差，如搜索走私现象，提示用户在使用AI工具时需保持警惕并验证信息来源。

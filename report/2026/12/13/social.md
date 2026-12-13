@@ -1,45 +1,51 @@
-# 🍉 吃瓜早报 · 2026-12-13
+## 今日概览
+| 主线 | 代表热搜 | 热度 |
+|------|---------|------|
+| 毕业生就业困境 | 500 applications and no luck: A top student's battle to find a job in China | 1.35 |
+| 体育赛事焦点 | 青稚二连国际赛FMVP | 1155976 |
+| 极端天气预警 | 湖北安徽等地将有暴雪大暴雪 | 36891262 |
+| AI经济新现象 | 90后女子靠AI宠物视频月入超10万 | 33380594 |
 
-> LLM 调用失败，输出原始信号，以下为当日 10 条原始信号（未经 AI 深度分析）。
+### 一、民生与政策
+#### 1. [500 applications and no luck: A top student's battle to find a job in China](https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss)
+- **来源**: BBC Top News | **热度**: 1.35
+- **摘要**: 顶尖大学毕业生求职遇阻，折射经济转型期就业压力。
+- **吃瓜点 / 洞察**: 💡 22岁传媒专业高材生苦寻工作一年无果，揭示学历含金量变化。AI技术冲击传统岗位，叠加房地产低迷，就业市场面临结构性挑战。
 
-#### 1. [MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead](https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/)
-- **来源**: HackerNews | **时间**: 2026-12-11T18:09:45Z
-- **链接**: [讨论](https://news.ycombinator.com/item?id=50856761)
-- **摘要**: （无）
+### 二、娱乐与明星
+#### 2. [青稚二连国际赛FMVP](https://s.weibo.com/weibo?q=%E9%9D%92%E7%A8%9A%E4%BA%8C%E8%BF%9E%E5%9B%BD%E9%99%85%E8%B5%9BFMVP&Refer=top)
+- **来源**: 微博热搜 | **热度**: 1155976
+- **摘要**: 青稚二连获国际赛FMVP，引发体育圈关注。
+- **吃瓜点 / 洞察**: 💡 体育赛事结果成为社交平台热议焦点，体现公众对年轻运动员的关注。传统体育荣誉与新兴社交媒体传播形成共振。
 
-#### 2. [UK police are using phone-extraction technology against activists](https://statewatch.org/news/2026/november/uk-police-using-israeli-tools-to-scrape-devices-of-pro-palestine-activists/)
-- **来源**: HackerNews | **时间**: 2026-12-11T17:16:55Z
-- **链接**: [讨论](https://news.ycombinator.com/item?id=50856029)
-- **摘要**: （无）
+### 三、公共事件与科技
+#### 3. [孙颖莎夺WTT总决赛女单冠军](https://www.toutiao.com/trending/7718780084202507802/?category_name=topic_innerflow&event_type=hot_board)
+- **来源**: 头条热榜 | **热度**: 45059089
+- **摘要**: 孙颖莎斩获WTT女单冠军，刷新乒坛纪录。
+- **吃瓜点 / 洞察**: 💡 国际赛事成绩引发民族自豪感，运动员个人突破成为社会话题。科技助力体育传播，赛事热度持续攀升。
 
-#### 3. [塞尔维亚爆炸致14名中国公民留院治疗](https://www.toutiao.com/trending/7718384026360221220/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227718384026360221220%22%2C%22hot_board_impr_id%22%3A%2220261213003145E7A516F3FBCFE747329B%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A%E7%88%86%E7%82%B8%E8%87%B414%E5%90%8D%E4%B8%AD%E5%9B%BD%E5%85%AC%E6%B0%91%E7%95%99%E9%99%A2%E6%B2%BB%E7%96%97%22%7D&rank=&style_id=40132&topic_id=7718384026360221220)
-- **来源**: 头条热榜 | **时间**: 时间未知 | **热度**: 25348864
-- **摘要**: recentProgress
+#### 4. [湖北安徽等地将有暴雪大暴雪](https://www.toutiao.com/trending/7717633844731756563/?category_name=topic_innerflow&event_type=hot_board)
+- **来源**: 头条热榜 | **热度**: 36891262
+- **摘要**: 中部地区暴雪预警，交通出行受阻。
+- **吃瓜点 / 洞察**: 💡 气象灾害预警引发公众对极端天气的关注，社交媒体成为信息扩散主渠道。气候变化对民生影响加剧，应急措施备受讨论。
 
-#### 4. [重庆市委：坚决拥护党中央决定](https://www.toutiao.com/trending/7718022036161266227/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%220%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227718022036161266227%22%2C%22hot_board_impr_id%22%3A%2220261213003145E7A516F3FBCFE747329B%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%87%8D%E5%BA%86%E5%B8%82%E5%A7%94%EF%BC%9A%E5%9D%9A%E5%86%B3%E6%8B%A5%E6%8A%A4%E5%85%9A%E4%B8%AD%E5%A4%AE%E5%86%B3%E5%AE%9A%22%7D&rank=&style_id=40132&topic_id=7718022036161266227)
-- **来源**: 头条热榜 | **时间**: 时间未知 | **热度**: 22936601
-- **摘要**: （无）
+#### 5. [90后女子靠AI宠物视频月入超10万](https://www.toutiao.com/trending/7718646409906520627/?category_name=topic_innerflow&event_type=hot_board)
+- **来源**: 头条热榜 | **热度**: 33380594
+- **摘要**: AI宠物视频创作者实现高收入，展现新经济形态。
+- **吃瓜点 / 洞察**: 💡 短视频平台催生新型职业路径，AI技术应用拓展创收模式。内容创作门槛降低，引发对数字经济就业形态的思考。
 
-#### 5. [培育和激发内需潜力，我们有底气](https://www.toutiao.com/article/7718303967981912586)
-- **来源**: 头条热榜 | **时间**: 时间未知 | **热度**: 20753895
-- **摘要**: （无）
+#### 6. [Cat Petting Simulator](https://pet-the-cat.pages.dev/)
+- **来源**: HackerNews | **热度**: 1.28
+- **摘要**: HackerNews热议AI互动模拟器项目。
+- **吃瓜点 / 洞察**: 💡 通过键盘控制虚拟猫咪互动的创意项目，展现技术趣味性。社区对AI应用边界和交互体验的讨论持续升温。
 
-#### 6. [中纪委回应一周打6虎](https://www.toutiao.com/trending/7718394511973502502/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227718394511973502502%22%2C%22hot_board_impr_id%22%3A%2220261213003145E7A516F3FBCFE747329B%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E7%BA%AA%E5%A7%94%E5%9B%9E%E5%BA%94%E4%B8%80%E5%91%A8%E6%89%936%E8%99%8E%22%7D&rank=&style_id=40132&topic_id=7718394511973502502)
-- **来源**: 头条热榜 | **时间**: 时间未知 | **热度**: 18778901
-- **摘要**: （无）
+#### 7. [JXL Art Gallery – JPEG XL](https://jpegxl.info/art/)
+- **来源**: Lobsters | **热度**: 1.04
+- **摘要**: JPEG XL艺术展引发技术圈关注。
+- **吃瓜点 / 洞察**: 💡 基于新型图像格式的数字艺术创作，凸显技术革新对创意产业的影响。极小体积的图像文件挑战传统视觉艺术形式。
 
-#### 7. [女副部卢小青被查](https://www.toutiao.com/trending/7716844462827343402/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227716844462827343402%22%2C%22hot_board_impr_id%22%3A%2220261213003145E7A516F3FBCFE747329B%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%A5%B3%E5%89%AF%E9%83%A8%E5%8D%A2%E5%B0%8F%E9%9D%92%E8%A2%AB%E6%9F%A5%22%7D&rank=&style_id=40132&topic_id=7716844462827343402)
-- **来源**: 头条热榜 | **时间**: 时间未知 | **热度**: 16991852
-- **摘要**: （无）
-
-#### 8. [20余名中企员工在塞军工厂爆炸中受伤](https://www.toutiao.com/trending/7718428390415404585/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227718428390415404585%22%2C%22hot_board_impr_id%22%3A%2220261213003145E7A516F3FBCFE747329B%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%2220%E4%BD%99%E5%90%8D%E4%B8%AD%E4%BC%81%E5%91%98%E5%B7%A5%E5%9C%A8%E5%A1%9E%E5%86%9B%E5%B7%A5%E5%8E%82%E7%88%86%E7%82%B8%E4%B8%AD%E5%8F%97%E4%BC%A4%22%7D&rank=&style_id=40132&topic_id=7718428390415404585)
-- **来源**: 头条热榜 | **时间**: 时间未知 | **热度**: 15374863
-- **摘要**: hot
-
-#### 9. [中国电车渗透率破72%意味着什么](https://www.toutiao.com/trending/7718401526770699830/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227718401526770699830%22%2C%22hot_board_impr_id%22%3A%2220261213003145E7A516F3FBCFE747329B%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E5%9B%BD%E7%94%B5%E8%BD%A6%E6%B8%97%E9%80%8F%E7%8E%87%E7%A0%B472%25%E6%84%8F%E5%91%B3%E7%9D%80%E4%BB%80%E4%B9%88%22%7D&rank=&style_id=40132&topic_id=7718401526770699830)
-- **来源**: 头条热榜 | **时间**: 时间未知 | **热度**: 13911752
-- **摘要**: （无）
-
-#### 10. [“莎头”首夺WTT总决赛混双冠军](https://www.toutiao.com/trending/7718190392105992730/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227718190392105992730%22%2C%22hot_board_impr_id%22%3A%2220261213003145E7A516F3FBCFE747329B%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E2%80%9C%E8%8E%8E%E5%A4%B4%E2%80%9D%E9%A6%96%E5%A4%BAWTT%E6%80%BB%E5%86%B3%E8%B5%9B%E6%B7%B7%E5%8F%8C%E5%86%A0%E5%86%9B%22%7D&rank=&style_id=40132&topic_id=7718190392105992730)
-- **来源**: 头条热榜 | **时间**: 时间未知 | **热度**: 12587873
-- **摘要**: （无）
+## 🧭 今日趋势小结
+1. **就业压力凸显**：青年失业率创新高，AI与房地产低迷双重冲击下，高学历群体面临职业转型困境。
+2. **AI经济形态多样化**：从宠物视频创作到图像艺术生成，AI技术正重塑内容生产与消费模式。
+3. **极端天气频发**：中东部暴雪预警反映气候异常，公众对灾害应对和出行安全高度关注。
+4. **体育成就引发共鸣**：国际赛事冠军与本土运动员突破，成为提振士气的社交热点。

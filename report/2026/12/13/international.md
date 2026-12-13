@@ -1,47 +1,42 @@
 ## 今日概览
 | 主线 | 代表报道 | 区域/议题 |
 |------|----------|----------|
-| 军事冲突升级 | Moment blast rips through Serbia explosives factory | 塞尔维亚
-| 政治危机 | Belgium's prime minister resigns after failed budget negotiations | 比利时
-| 数据安全漏洞 | Ryanair and Jet2 hit by data breach on 575,000 passengers | 欧洲航空业
-| 人道主义困境 | Gaza doctors save baby delivered from mother killed in Israeli air strike | 加沙地带
-| 国际关系紧张 | Pakistan's defense minister stirs tensions with J-35 remarks | 巴基斯坦 |
+| 青年就业 | 500 applications and no luck: A top student's battle to find a job in China | 中国 |
+| 美国选举 | Republicans win last two House seats of midterms following Louisiana runoffs | 美国 |
+| 国际关系 | Buckingham Palace issued warning over Andrew bankers’ North Korea links | 英国 |
+| 社会民生 | Christmas travel and last day for post: Your essential guide to the festive period | 英国 |
+| 文化动态 | Michael Palin 'not sure truce is possible' over John Cleese and Eric Idle feud | 英国 |
 
-### 一、地缘与冲突
-#### 1. Moment blast rips through Serbia explosives factory
-- **来源**: BBC Top News | **时间**: 2026-12-12
-- **摘要**: 塞尔维亚军工厂爆炸造成多人伤亡，14名中国公民留院治疗。
-- **深度洞察**: 💡 塞尔维亚军工厂爆炸事件引发国际关注，中国公民伤亡凸显安全风险。当地官员称事故导致数十人遇难，数百人受伤，现场画面显示建筑严重损毁。此次爆炸可能与区域安全局势相关，需关注后续调查。
+### 一、青年就业困境
+#### 1. [500 applications and no luck: A top student's battle to find a job in China](https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss)
+- **来源**: BBC Top News | **时间**: 今天
+- **摘要**: 一名中国顶尖大学毕业生在一年内申请了500份工作却未能获得任何机会，映射出中国青年就业难题。
+- **深度洞察**: 中国青年就业市场面临严峻挑战，经济放缓和AI技术重塑就业结构，使许多毕业生感到迷茫。随着经济复苏乏力，毕业生对高等教育带来更好生活的信念开始动摇，社会上普遍出现对就业前景的焦虑。
 
-#### 2. Gaza doctors save baby delivered from mother killed in Israeli air strike
-- **来源**: BBC Top News | **时间**: 过去24h
-- **摘要**: 加沙医生在空袭中抢救出被母亲杀死的婴儿。
-- **深度洞察**: 💡 以色列空袭导致孕妇死亡，但医生成功抢救出婴儿，反映冲突中的人道主义挑战。事件发生在新总理上任后，可能影响地区局势走向，凸显战争对平民的冲击。
+### 二、美国政治动态
+#### 2. [Republicans win last two House seats of midterms following Louisiana runoffs](https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss)
+- **来源**: BBC Top News | **时间**: 今天
+- **摘要**: 美国共和党在路易斯安那州的选举中获得最后两个众议院席位，巩固了其在国会中的地位。
+- **深度洞察**: 共和党在路易斯安那州的选举中获胜，反映了美国中期选举中选民对经济和政治议题的关注。尽管民主党在国会中占据多数，但共和党在某些关键州的胜利表明政治格局仍存在波动。
 
-#### 3. Pakistan's defense minister stirs tensions with J-35 remarks
-- **来源**: 头条热榜 | **时间**: 过去24h
-- **摘要**: 巴基斯坦防长提及歼-35刺激印度。
-- **深度洞察**: 💡 巴基斯坦防长言论被解读为对印度的军事挑衅，可能加剧南亚地区紧张关系。此举或与区域军备竞赛相关，需警惕局势升级风险。
+#### 3. [Buckingham Palace issued warning over Andrew bankers’ North Korea links](https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss)
+- **来源**: BBC Top News | **时间**: 今天
+- **摘要**: 英国王室向欧洲领导人发出警告，涉及前王子安德鲁的商业伙伴与朝鲜的联系。
+- **深度洞察**: 王室对前王子安德鲁的商业联系发出警告，显示出英国王室对国际关系和安全事务的高度关注。这些联系可能对英国的外交政策和国际形象产生潜在影响。
 
-### 二、政治与外交
-#### 4. Belgium's prime minister resigns after failed budget negotiations
-- **来源**: BBC Top News | **时间**: 2026-12-12
-- **摘要**: 比利时首相因预算谈判失败辞职。
-- **深度洞察**: 💡 比利时政治僵局持续，首相辞职反映欧盟内部协调困难。该事件可能影响欧洲经济政策制定，凸显多党制国家的治理挑战。
+### 三、社会与民生
+#### 4. [Christmas travel and last day for post: Your essential guide to the festive period](https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&at_campaign=rss)
+- **来源**: BBC Top News | **时间**: 今天
+- **摘要**: 英国圣诞和新年期间的交通与邮政服务安排公布，提醒公众提前规划。
+- **深度洞察**: 英国政府为公众提供了圣诞期间交通和邮政服务的详细指南，以帮助人们更好地应对节日出行和物流需求。这些安排反映了节日期间社会运行的调整和公众对服务的依赖。
 
-#### 5. Chris Mason: Burnham's Manchester City dealings are about much more than football
-- **来源**: BBC Top News | **时间**: 2026-12-12
-- **摘要**: 英国首相与曼城俱乐部的关联引发关注。
-- **深度洞察**: 💡 首相Burnham与曼城的密切联系被质疑涉及利益冲突，释放54场相关活动名单引发舆论争议。此事件可能影响公众对政府透明度的信任。
-
-### 三、经济与安全
-#### 6. Ryanair and Jet2 hit by data breach on 575,000 passengers
-- **来源**: BBC Top News | **时间**: 2026-12-12
-- **摘要**: 两家欧洲航空公司遭遇大规模数据泄露。
-- **深度洞察**: 💡 575,000名乘客数据泄露暴露航空业安全漏洞，涉及英国与爱尔兰的多家企业。事件可能引发对个人信息保护的重新审视，影响消费者信心。
+#### 5. [Michael Palin 'not sure truce is possible' over John Cleese and Eric Idle feud](https://www.bbc.co.uk/news/articles/cj752gxznryxo?at_medium=RSS&at_campaign=rss)
+- **来源**: BBC Top News | **时间**: 今天
+- **摘要**: 迈克尔·帕林对约翰·克里思和埃里克·艾尔德之间的矛盾表示担忧。
+- **深度洞察**: 前《蒙提·派森》成员迈克尔·帕林对两位昔日搭档的矛盾表示遗憾，认为这反映了喜剧团队内部关系的复杂性。这一事件可能影响公众对团队合作和文化传承的看法。
 
 ## 🧭 今日趋势小结
-1. **塞尔维亚爆炸事件**：军工厂事故造成重大人员伤亡，中国公民受影响，凸显区域安全风险。
-2. **欧洲政治动荡**：比利时预算僵局导致首相辞职，反映欧盟内部治理难题。
-3. **军事对峙升级**：巴基斯坦防长言论刺激印度，可能加剧南亚地区紧张态势。
-4. **数据安全危机**：欧洲航空业遭遇大规模信息泄露，暴露关键基础设施脆弱性。
+1. 中国青年就业市场持续低迷，经济放缓和AI技术对传统行业的影响加剧了毕业生的困境。
+2. 美国中期选举中，共和党在部分关键州取得进展，显示选民对经济和政治议题的关注。
+3. 英国王室在国际安全事务中展现主动，对前王子安德鲁的商业联系发出警告，凸显其在外交层面的谨慎态度。
+4. 圣诞节前的社会服务安排反映了公众对节日出行和物流的依赖，以及政府对民生的关注。
