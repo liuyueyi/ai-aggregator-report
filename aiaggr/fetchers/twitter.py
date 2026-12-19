@@ -9,6 +9,7 @@ from .base import BaseFetcher, Signal, normalize_score
 
 _TWITTERAPI_IO = "https://api.twitterapi.io/twitter/tweet/advanced_search"
 _XQUIK = "https://xquik.com/api/v1/x/tweets/search"
+_SORSA = "https://api.sorsa.io/v3/search-tweets"
 _CONTRACT = "2026-04-29"
 
 
@@ -17,7 +18,7 @@ def _tweet_url(screen_name: str, tweet_id: str) -> str:
 
 
 def _pick_tweets(data: dict) -> list[dict]:
-    """兼容 TwitterAPI.io / Xquik 的不同返回形态。"""
+    """兼容 TwitterAPI.io / Xquik / Sorsa 的不同返回形态。"""
     if isinstance(data.get("data"), dict):
         inner = data["data"]
         tweets = inner.get("tweets") or inner.get("items") or []
@@ -35,7 +36,7 @@ def _pick_tweets(data: dict) -> list[dict]:
 
 
 def _parse_tweet(t: dict, screen_name: str) -> Signal | None:
-    text = t.get("text") or t.get("content") or t.get("tweet") or ""
+    text = t.get("text") or t.get("full_text") or t.get("content") or t.get("tweet") or ""
     if isinstance(text, dict):
         text = text.get("text", "")
     text = str(text).strip()
@@ -43,7 +44,7 @@ def _parse_tweet(t: dict, screen_name: str) -> Signal | None:
     if not text or not tid:
         return None
     url = t.get("url") or _tweet_url(screen_name, str(tid))
-    likes = int(t.get("like_count") or t.get("favorite_count") or 0)
+    likes = int(t.get("like_count") or t.get("likes_count") or t.get("favorite_count") or 0)
     rts = int(t.get("retweet_count") or 0)
     replies = int(t.get("reply_count") or 0)
     heat = likes + rts * 2
@@ -56,7 +57,7 @@ def _parse_tweet(t: dict, screen_name: str) -> Signal | None:
     )
     # 简化 ISO 时间（Twitter 返回如 "Tue Aug 05 12:00:00 +0000 2026"）
     published_at = None
-    if created and "T" in str(created):
+    if created and "T" in str(created) and str(created)[:4].isdigit():
         published_at = str(created)
     else:
         try:
@@ -82,12 +83,13 @@ def _parse_tweet(t: dict, screen_name: str) -> Signal | None:
 
 
 class TwitterFetcher(BaseFetcher):
-    """Twitter/X 专用抓取器（双后端，参考 ai-trend-publish twitter-scraper）。
+    """Twitter/X 专用抓取器。
 
-    - 首选 TwitterAPI.io：X-API-Key 头（env TWITTER_API_KEY）
+    - SORSA_API_KEY 非空时只使用 Sorsa，不跨服务重试。
+    - 否则保持原有顺序，首选 TwitterAPI.io：X-API-Key 头（env TWITTER_API_KEY）
     - 失败 fallback Xquik：x-api-key 头（env XQUIK_API_KEY）+ 契约头
     - config.accounts: [screen_name, ...]，每个账号查近 24h 非回复推文
-    - 两者都未配置 key 时返回空并提示
+    - 未配置任何 key 时返回空并提示
     """
 
     source_key = "twitter"
@@ -96,12 +98,13 @@ class TwitterFetcher(BaseFetcher):
 
     def __init__(self, config: dict | None = None):
         super().__init__(config)
+        self._sorsa_key = env("SORSA_API_KEY", "").strip()
         self._io_key = env("TWITTER_API_KEY", "").strip()
         self._xquik_key = env("XQUIK_API_KEY", "").strip()
 
     async def fetch(self, client: httpx.AsyncClient) -> list[Signal]:
-        if not self._io_key and not self._xquik_key:
-            print("[Twitter/X] 未配置 TWITTER_API_KEY / XQUIK_API_KEY，跳过（RSSHub /twitter 路由可作备选）")
+        if not (self._sorsa_key or self._io_key or self._xquik_key):
+            print("[Twitter/X] 未配置 SORSA_API_KEY / TWITTER_API_KEY / XQUIK_API_KEY，跳过（RSSHub /twitter 路由可作备选）")
             return []
         accounts = self.config.get("accounts") or [self.config.get("account")] or []
         accounts = [a for a in accounts if a]
@@ -128,6 +131,20 @@ class TwitterFetcher(BaseFetcher):
         return out
 
     async def _fetch_one(self, client: httpx.AsyncClient, query: str) -> list[dict]:
+        if self._sorsa_key:
+            try:
+                resp = await client.post(
+                    _SORSA,
+                    json={"query": query, "order": "popular"},
+                    headers={"ApiKey": self._sorsa_key},
+                    follow_redirects=False,
+                    timeout=self.timeout,
+                )
+                resp.raise_for_status()
+                return _pick_tweets(resp.json())
+            except (httpx.HTTPError, ValueError) as e:
+                print(f"[Twitter/X] Sorsa failed: {type(e).__name__}")
+                return []
         if self._io_key:
             try:
                 resp = await client.get(
