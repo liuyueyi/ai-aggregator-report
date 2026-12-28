@@ -11,7 +11,7 @@
 ## ✨ 核心特性
 
 - **统一数据源层**：65+ 源统一注册、统一 `Signal` 输出，网络脆弱源自动跳过（`safe_fetch`）不影响整体
-- **社交源接入**：头条直连公开热榜 API；公众号 / 小红书 / X 走 RSSHub 路由（`RsshubFetcher`）；Twitter 双后端专用 API（TwitterAPI.io + Xquik）——均 fail-open
+- **社交源接入**：头条直连公开热榜 API；公众号 / 小红书 / X 走 RSSHub 路由（`RsshubFetcher`）；Twitter 专用 API（Sorsa / TwitterAPI.io / Xquik）——均 fail-open
 - **生态追踪**：`cli_tracker` / `agents_tracker` 通过 GitHub API 追踪 AI CLI（Claude Code / Skills 等）与 Agent 生态热议题，生成独立专题报告（不占用主题日报位）
 - **可配置 LLM**：OpenAI 兼容协议（OpenAI / DeepSeek / Doubao / OneAPI 等），仅需 3 个环境变量
 - **本地去重 + 幂等**：canonical URL 去重、跨源分数叠加、跨日指纹去重（按窗口归档）、报告已存在自动跳过（可 `--force` 重跑）
@@ -37,7 +37,7 @@
 | **AI/公司博客** | `huggingface-blog` · `lilianweng` · `nvidia-blog` · `stability-ai` · `deepmind-blog` · `runway-research` · `the-decoder` · `replicate-blog` |
 | **播客/专栏** | `lexfridman` · `80000hours` · `latentspace` · `waitbutwhy` · `jamesclear` · `paulgraham` · `scottyoung` · `dankoe` · `farnamstreet` |
 | **聚合源** | `hnrss-best` · `producthunt-feed` · `lobsters-feed` · `r/programming` · `r/MachineLearning` · `r/LocalLLaMA` · `r/StableDiffusion` · `r/midjourney` · `r/comfyui` · `r/singularity` |
-| **社交（RSSHub/专用 API）** | `wechat_gzh` · `xiaohongshu` · `twitter_x`（RSSHub 路由） · `twitter`（TwitterAPI.io / Xquik） · `toutiao`（直连热榜） |
+| **社交（RSSHub/专用 API）** | `wechat_gzh` · `xiaohongshu` · `twitter_x`（RSSHub 路由） · `twitter`（Sorsa / TwitterAPI.io / Xquik） · `toutiao`（直连热榜） |
 | **自定义** | `user`（OPML） |
 | **生态追踪** | `cli_tracker` · `agents_tracker`（GitHub API，仅产出专题报告，不参与主题日报） |
 
@@ -264,12 +264,20 @@ GITHUB_TOKEN=
 PAGES_URL=
 # RSSHub 实例地址（公众号/小红书/X 路由用，默认 https://rsshub.app）
 RSSHUB_BASE_URL=
-# Twitter/X 专用 API（二选一或都配，配其一才启用）
+# Twitter/X 专用 API（可选）
+SORSA_API_KEY=       # Sorsa 独立密钥，非空时只使用 Sorsa
 TWITTER_API_KEY=     # TwitterAPI.io 的 X-API-Key
 XQUIK_API_KEY=       # Xquik 的 x-api-key
 # 证据补全正文抓取（article 工作流，走 Jina Reader 认证）
 JINA_API_KEY=
 ```
+
+TwitterAPI.io 已[停止服务](https://twitterapi.io/)。如需迁移现有的 `twitter` 数据源，
+请按[迁移说明](https://api.sorsa.io/migrate-from-twitterapi-io)申请独立密钥，勿复用原密钥。
+配置 `SORSA_API_KEY` 后，每个查询只请求一页（最多 20 条，按热门排序，可能产生费用），
+失败时跳过当前账号，不把查询转发给其他服务。留空则保留原有逻辑。
+如需在 GitHub Actions 中启用，在仓库设置中添加同名 secret，并在
+`daily-report.yml` 的 `Fetch` 步骤的 `env` 下添加 `SORSA_API_KEY: ${{ secrets.SORSA_API_KEY }}`。
 
 ### `config.yaml`
 
